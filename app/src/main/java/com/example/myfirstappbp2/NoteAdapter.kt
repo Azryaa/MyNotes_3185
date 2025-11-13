@@ -1,0 +1,38 @@
+package com.example.myfirstappbp2
+
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.widget.TextView
+import androidx.recyclerview.widget.RecyclerView
+
+class NoteAdapter(
+    private val notes: List<Note>,
+    private val onItemClick: (Note) -> Unit
+) : RecyclerView.Adapter<NoteAdapter.NoteViewHolder>() {
+
+    inner class NoteViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
+        val tvTitle: TextView = itemView.findViewById(R.id.tv_title)
+        val tvPriority: TextView = itemView.findViewById(R.id.tv_priority)
+        val tvContentPreview: TextView = itemView.findViewById(R.id.tv_content_preview)
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): NoteViewHolder {
+        val view = LayoutInflater.from(parent.context)
+            .inflate(R.layout.item_row_note, parent, false)
+        return NoteViewHolder(view)
+    }
+
+    override fun onBindViewHolder(holder: NoteViewHolder, position: Int) {
+        val note = notes[position]
+        holder.tvTitle.text = note.title
+        holder.tvPriority.text = note.priority
+        holder.tvContentPreview.text = note.content
+
+        holder.itemView.setOnClickListener {
+            onItemClick(note)
+        }
+    }
+
+    override fun getItemCount(): Int = notes.size
+}

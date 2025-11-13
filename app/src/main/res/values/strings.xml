@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+    <string name="welcome_message">Selamat Datang!</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_about">About</string>
+    <string name="add_note">Tambah Catatan</string>
+    <string name="label_title">Judul Catatan</string>
+    <string name="hint_title">Masukkan judul catatan</string>
+    <string name="label_content">Isi Catatan</string>
+    <string name="hint_content">Masukkan isi catatan</string>
+    <string name="label_priority">Prioritas</string>
+    <string name="priority_high">Penting</string>
+    <string name="priority_normal">Normal</string>
+    <string name="priority_low">Rendah</string>
+    <string name="btn_save">Simpan</string>
+    <string name="about_text">Nama: Rafael Azarya Saputra\nNIM: 24.12.3185</string>
+    <string name="validation_fill_all">Mohon isi semua data dan pilih prioritas.</string>
+    <string name="note_saved">Catatan berhasil disimpan.</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string-array name="nama_array_kota">
+        <item>Yogyakarta</item>
+        <item>Jakarta</item>
+        <item>Surabaya</item>
+        <item>Bandung</item>
+        <item>Ngawi</item>
+    </string-array>
+</resources>
